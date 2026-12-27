@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Coastal Drive",
+  "description": "Ultra-graphics 3D coastal racing game with dynamic weather, wet reflections, real shadows, HDR bloom, and festival landmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

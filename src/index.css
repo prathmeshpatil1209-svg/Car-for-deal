@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Oxanium", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #080b12;
+  color: #f8fafc;
+  font-family: var(--font-body);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.hud-panel {
+  background: rgba(9, 13, 21, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+}
+
+.hud-btn {
+  background: rgba(12, 17, 27, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f1f5f9;
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.hud-btn:hover {
+  background: rgba(30, 41, 59, 0.88);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.hud-btn:active {
+  transform: scale(0.95);
+}
+
+.hud-btn:focus-visible {
+  outline: 2px solid #ff7a2f;
+  outline-offset: 2px;
+}
+
+.hud-btn-active {
+  background: #ff6e26;
+  border-color: #ffb07c;
+  color: #090d15;
+  box-shadow: 0 4px 16px rgba(255, 110, 38, 0.42);
+}
+
+.hud-btn-active:hover {
+  background: #ff8240;
+  border-color: #ffd0b0;
+  color: #090d15;
+}
+
+.cta-primary {
+  background: #ff6a24;
+  border: 1px solid rgba(255, 224, 196, 0.65);
+  color: #0a0e16;
+  box-shadow: 0 12px 34px rgba(255, 106, 36, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s ease, box-shadow 0.2s ease;
+}
+
+.cta-primary:hover {
+  background: #ff7f3b;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 42px rgba(255, 116, 46, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.cta-primary:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.cta-primary:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.swatch-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.14s ease, box-shadow 0.14s ease;
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.38), 0 2px 8px rgba(0, 0, 0, 0.42);
+}
+
+.swatch-btn:hover {
+  transform: scale(1.14);
+}
+
+.swatch-btn-active {
+  border-color: #ffffff;
+  transform: scale(1.18);
+  box-shadow: 0 0 0 2px #ff7a2f, 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.num-shadow {
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.72), 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+@keyframes phoneRotate {
+  0%, 15% { transform: rotate(0deg); }
+  45%, 75% { transform: rotate(-90deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.phone-rotate-anim {
+  animation: phoneRotate 2.1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phone-rotate-anim {
+    animation: none;
+  }
+}
+
+.touch-btn {
+  background: rgba(9, 13, 21, 0.62);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  color: rgba(255, 255, 255, 0.94);
+  touch-action: none;
+  transition: transform 0.08s ease, background-color 0.08s ease, border-color 0.08s ease;
+}
+
+.touch-btn.pressed {
+  background: rgba(255, 118, 38, 0.85);
+  border-color: #ffffff;
+  transform: scale(0.94);
+}
+
+.touch-gas {
+  background: rgba(16, 165, 104, 0.34);
+  border-color: rgba(110, 255, 185, 0.5);
+}
+.touch-gas.pressed {
+  background: rgba(26, 204, 128, 0.85);
+}
+
+.touch-brake {
+  background: rgba(210, 42, 42, 0.34);
+  border-color: rgba(255, 136, 136, 0.5);
+}
+.touch-brake.pressed {
+  background: rgba(235, 64, 64, 0.86);
+}
+
+.touch-nitro {
+  background: rgba(14, 145, 220, 0.36);
+  border-color: rgba(125, 211, 252, 0.58);
+}
+.touch-nitro.pressed {
+  background: rgba(14, 165, 233, 0.9);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.72);
+}
+
+.kbd-chip {
+  display: inline-block;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 1.3;
+}
